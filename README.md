@@ -2,7 +2,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=200&section=header&text=Ruben%20L%C3%B3pez&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Ingenier%C3%ADa%20en%20Sistemas&descAlignY=55&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8957E5&center=true&vCenter=true&width=600&lines=Estudiante+de+Ingenier%C3%ADa+en+Sistemas;Backend+con+Java+%2B+Spring+Boot;Aprendiendo+Linux+y+Bash+desde+cero;Bienvenido%2Fa+a+mi+perfil+%F0%9F%91%8B" alt="Texto animado"/>
+<p>
+  <img src="https://img.shields.io/badge/Backend-Developer-1f6feb?style=for-the-badge" alt="Backend Developer"/>
+  <img src="https://img.shields.io/badge/Java%20%7C%20Spring%20Boot-8957e5?style=for-the-badge&logo=spring&logoColor=white" alt="Java y Spring Boot"/>
+  <img src="https://img.shields.io/badge/Estudiante-Ingenier%C3%ADa%20en%20Sistemas-30363d?style=for-the-badge" alt="Estudiante de Ingeniería en Sistemas"/>
+</p>
 
 <img src="https://komarev.com/ghpvc/?username=LuchCodeDev&color=8957e5&style=for-the-badge&label=Visitas" alt="Contador de visitas"/>
 
@@ -49,26 +53,10 @@ Actualmente trabajo con **Java y Spring Boot**, mientras sigo reforzando **C#**,
   <img src="https://skillicons.dev/icons?i=java,spring,cs,bash,linux,py,git,vscode&theme=dark" alt="Tech stack"/>
 </p>
 
-### 📊 GitHub Analytics
+### 📊 GitHub Streak
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=LuchCodeDev&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub stats"/>
   <img height="165" src="https://streak-stats.demolab.com/?user=LuchCodeDev&theme=radical&hide_border=true" alt="GitHub streak"/>
-</p>
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuchCodeDev&layout=compact&theme=radical&hide_border=true" alt="Top languages"/>
-</p>
-
-### 🏆 Trofeos
-
-<p>
-  <img src="https://github-profile-trophy.vercel.app/?username=LuchCodeDev&theme=radical&no-frame=true&row=1&column=6" alt="GitHub trophies"/>
-</p>
-
-### 📈 Actividad reciente
-
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=LuchCodeDev&theme=radical&hide_border=true&area=true" alt="Gráfica de actividad"/>
 </p>
 
 ### 📌 Proyectos
