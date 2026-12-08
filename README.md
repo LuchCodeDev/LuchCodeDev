@@ -1,14 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=180&section=header&text=LuchCodeDev&fontSize=46&fontColor=39FF14&animation=blink&fontAlignY=40&desc=%24%20whoami%20%E2%86%92%20Ruben%20L%C3%B3pez%20%7C%20Backend%20Developer&descAlignY=75&descSize=14" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=800&color=39FF14&background=000000&center=true&vCenter=true&width=600&height=70&lines=ruben%40LuchCodeDev%3A~%24+whoami;LuchCodeDev;ruben%40LuchCodeDev%3A~%24+cat+stack.txt;Java+%2B+Spring+Boot+%7C+C%23+%7C+Bash" alt="Terminal animado"/>
 
-```bash
-ruben@LuchCodeDev:~$ neofetch --minimal
-OS: Linux
-Stack: Java + Spring Boot | C# | Bash
-Carrera: Ingeniería en Sistemas
-Status: compilando... ✅
-```
+<sub>Ingeniería en Sistemas · Backend Developer</sub>
 
 <p>
   <img src="https://img.shields.io/badge/Backend-Developer-1f6feb?style=for-the-badge" alt="Backend Developer"/>
