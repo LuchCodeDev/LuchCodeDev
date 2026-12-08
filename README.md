@@ -43,9 +43,21 @@ Actualmente trabajo con **Java y Spring Boot**, mientras sigo reforzando **C#**,
 
 ### 🔗 Conecta conmigo
 
-<p>
-  <a href="https://github.com/ruben0901204620"><img src="https://img.shields.io/badge/Otra%20cuenta-ruben0901204620-181717?style=for-the-badge&logo=github&logoColor=white" alt="Otra cuenta de GitHub"/></a>
-</p>
+<table>
+<tr>
+<td width="72" align="center" valign="top">
+  <img src="https://github.com/ruben0901204620.png" width="56" height="56" style="border-radius:50%"/>
+</td>
+<td valign="top">
+
+**¿Buscas mis proyectos de la universidad?**
+Las capacitaciones y proyectos de curso los llevo en mi otra cuenta.
+
+<a href="https://github.com/ruben0901204620"><img src="https://img.shields.io/badge/Ver%20perfil-ruben0901204620-39FF14?style=for-the-badge&logo=github&logoColor=black" alt="Ver perfil de ruben0901204620"/></a>
+
+</td>
+</tr>
+</table>
 
 ### 🛠️ Tech Stack
 
