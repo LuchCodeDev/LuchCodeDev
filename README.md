@@ -1,14 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=200&section=header&text=Ruben%20L%C3%B3pez&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Ingenier%C3%ADa%20en%20Sistemas&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=180&section=header&text=LuchCodeDev&fontSize=46&fontColor=39FF14&animation=blink&fontAlignY=40&desc=%24%20whoami%20%E2%86%92%20Ruben%20L%C3%B3pez%20%7C%20Backend%20Developer&descAlignY=75&descSize=14" width="100%"/>
+
+```bash
+ruben@LuchCodeDev:~$ neofetch --minimal
+OS: Linux
+Stack: Java + Spring Boot | C# | Bash
+Carrera: Ingeniería en Sistemas
+Status: compilando... ✅
+```
 
 <p>
   <img src="https://img.shields.io/badge/Backend-Developer-1f6feb?style=for-the-badge" alt="Backend Developer"/>
   <img src="https://img.shields.io/badge/Java%20%7C%20Spring%20Boot-8957e5?style=for-the-badge&logo=spring&logoColor=white" alt="Java y Spring Boot"/>
   <img src="https://img.shields.io/badge/Estudiante-Ingenier%C3%ADa%20en%20Sistemas-30363d?style=for-the-badge" alt="Estudiante de Ingeniería en Sistemas"/>
 </p>
-
-<img src="https://komarev.com/ghpvc/?username=LuchCodeDev&color=8957e5&style=for-the-badge&label=Visitas" alt="Contador de visitas"/>
 
 </div>
 
@@ -50,7 +56,10 @@ Actualmente trabajo con **Java y Spring Boot**, mientras sigo reforzando **C#**,
 ### 🛠️ Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,cs,bash,linux,py,git,vscode&theme=dark" alt="Tech stack"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,spring,cs,visualstudio,mysql,bash,linux,git,vscode&theme=dark" alt="Tech stack"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
 </p>
 
 ### 📊 GitHub Streak
