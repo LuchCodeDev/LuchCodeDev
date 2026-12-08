@@ -53,7 +53,7 @@ Actualmente trabajo con **Java y Spring Boot**, mientras sigo reforzando **C#**,
 **¿Buscas mis proyectos de la universidad?**
 Las capacitaciones y proyectos de curso los llevo en mi otra cuenta.
 
-<a href="https://github.com/ruben0901204620"><img src="https://img.shields.io/badge/Ver%20perfil-ruben0901204620-39FF14?style=for-the-badge&logo=github&logoColor=black" alt="Ver perfil de ruben0901204620"/></a>
+<a href="https://github.com/ruben0901204620"><img src="https://img.shields.io/badge/Ver%20perfil-ruben0901204620-238636?style=for-the-badge&logo=github&logoColor=white" alt="Ver perfil de ruben0901204620"/></a>
 
 </td>
 </tr>
