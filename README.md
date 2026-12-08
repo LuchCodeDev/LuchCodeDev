@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=800&color=39FF14&background=000000&center=true&vCenter=true&width=600&height=70&lines=ruben%40LuchCodeDev%3A~%24+whoami;LuchCodeDev;ruben%40LuchCodeDev%3A~%24+cat+stack.txt;Java+%2B+Spring+Boot+%7C+C%23+%7C+Bash" alt="Terminal animado"/>
-
-<sub>Ingeniería en Sistemas · Backend Developer</sub>
+<img src="banner.svg" alt="LuchCodeDev — terminal" width="100%"/>
 
 <p>
   <img src="https://img.shields.io/badge/Backend-Developer-1f6feb?style=for-the-badge" alt="Backend Developer"/>
